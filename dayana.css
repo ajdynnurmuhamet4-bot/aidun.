@@ -1,0 +1,24 @@
+* {
+    margin:0px; padding:0px;
+}
+body {
+    height: 5000px; background-color: pink; 
+}
+#foor{
+    text-align: center; font-size: 60px; margin:50px;
+}
+#floor {
+    height:600px; width: 1000px;border-radius: 15px;margin:0 auto;display: block;
+    text-align: center;
+}
+#openBtn {
+    display: block; margin:25px auto;padding: 12px 25px;background-color: #d87991;
+    color: white; border: none;border-radius: 20px; font-size: 27px; cursor: pointer;
+}
+#point {
+    margin-top:100 px; font-size: 27;color:black;text-align: center;
+
+
+}
+    
+
